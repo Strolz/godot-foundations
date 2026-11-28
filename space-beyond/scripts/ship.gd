@@ -1,6 +1,8 @@
 extends Area2D
 
-var max_speed := 1200
+var normal_speed := 800.0
+var max_speed := normal_speed
+var boost_speed := 2000.0
 
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
@@ -11,6 +13,7 @@ var gem_count := 0
 func _ready() -> void:
 	get_node("UI/HealthBar").value = health
 	area_entered.connect(_on_area_entered)
+	get_node("Timer").timeout.connect(_on_timer_timeout)
 
 func _process(delta: float) -> void:
 	var direction := Vector2(0, 0)
@@ -21,6 +24,9 @@ func _process(delta: float) -> void:
 		direction = direction.normalized()
 	if velocity.length() > 0.0:
 		get_node("Sprite2D").rotation = velocity.angle()
+	if Input.is_action_just_pressed("boost"):
+		max_speed = boost_speed
+		get_node("Timer").start()
 
 	var desired_velocity := max_speed * direction
 	var steering_vector := desired_velocity - velocity
@@ -46,3 +52,7 @@ func set_health(new_health: int) -> void:
 	get_node("UI/HealthBar").value = health
 	if health <= 0:
 		health = 0
+
+func _on_timer_timeout() -> void:
+	max_speed = normal_speed
+	

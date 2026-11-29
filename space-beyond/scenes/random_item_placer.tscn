@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://byqsaaood1p24"]
 
+[ext_resource type="Script" uid="uid://ddxg6r2ay2b43" path="res://scripts/random_item_placer.gd" id="1_m53s6"]
+
 [node name="RandomItemPlacer" type="Node2D" unique_id=1186594056]
+script = ExtResource("1_m53s6")
+
+[node name="Timer" type="Timer" parent="." unique_id=263214022]
+autostart = true

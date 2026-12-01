@@ -13,7 +13,7 @@ var gem_count := 0
 func _ready() -> void:
 	get_node("UI/HealthBar").value = health
 	area_entered.connect(_on_area_entered)
-	get_node("Timer").timeout.connect(_on_timer_timeout)
+	get_node("BoostTimer").timeout.connect(_on_boost_timer_timeout)
 
 func _process(delta: float) -> void:
 	var direction := Vector2(0, 0)
@@ -53,6 +53,6 @@ func set_health(new_health: int) -> void:
 	if health <= 0:
 		health = 0
 
-func _on_timer_timeout() -> void:
+func _on_boost_timer_timeout() -> void:
 	max_speed = normal_speed
 	

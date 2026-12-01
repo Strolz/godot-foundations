@@ -33,7 +33,7 @@ position = Vector2(-45, -19)
 rotation = 1.99722
 scale = Vector2(0.24999997, 0.24999997)
 
-[node name="Timer" type="Timer" parent="." unique_id=34189935]
+[node name="BoostTimer" type="Timer" parent="." unique_id=34189935]
 one_shot = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1994987548]
@@ -66,3 +66,5 @@ offset_right = 32.0
 offset_bottom = -69.0
 text = "x0"
 label_settings = SubResource("LabelSettings_i65u2")
+
+[node name="HealthTimer" type="Timer" parent="." unique_id=1081824633]

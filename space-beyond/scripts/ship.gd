@@ -7,13 +7,14 @@ var boost_speed := 2000.0
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
 
-var health := 0
+var health := 100
 var gem_count := 0
 
 func _ready() -> void:
 	get_node("UI/HealthBar").value = health
 	area_entered.connect(_on_area_entered)
 	get_node("BoostTimer").timeout.connect(_on_boost_timer_timeout)
+	get_node("HealthTimer").timeout.connect(_on_health_timer_timeout)
 
 func _process(delta: float) -> void:
 	var direction := Vector2(0, 0)
@@ -26,7 +27,7 @@ func _process(delta: float) -> void:
 		get_node("Sprite2D").rotation = velocity.angle()
 	if Input.is_action_just_pressed("boost"):
 		max_speed = boost_speed
-		get_node("Timer").start()
+		get_node("BoostTimer").start()
 
 	var desired_velocity := max_speed * direction
 	var steering_vector := desired_velocity - velocity
@@ -55,4 +56,5 @@ func set_health(new_health: int) -> void:
 
 func _on_boost_timer_timeout() -> void:
 	max_speed = normal_speed
-	
+func _on_health_timer_timeout() -> void:
+	set_health(health - 10)

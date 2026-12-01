@@ -68,3 +68,4 @@ text = "x0"
 label_settings = SubResource("LabelSettings_i65u2")
 
 [node name="HealthTimer" type="Timer" parent="." unique_id=1081824633]
+autostart = true

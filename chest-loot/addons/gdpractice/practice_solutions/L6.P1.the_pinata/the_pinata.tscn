@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dl3e5oo6bjp3r"]
+
+[ext_resource type="PackedScene" uid="uid://bw7xpqdakrh5n" path="res://addons/gdpractice/practice_solutions/L6.P1.the_pinata/balloon_pinata.tscn" id="1_7mc3c"]
+[ext_resource type="PackedScene" uid="uid://dmjrfifchvjjl" path="res://addons/gdpractice/practice_solutions/L6.P1.the_pinata/background.tscn" id="2_mpckc"]
+
+[node name="ThePiñata" type="Node2D" unique_id=1700507129]
+metadata/_edit_horizontal_guides_ = []
+
+[node name="BalloonPinata" parent="." unique_id=2042722551 instance=ExtResource("1_7mc3c")]
+
+[node name="Background" parent="." unique_id=2013386332 instance=ExtResource("2_mpckc")]

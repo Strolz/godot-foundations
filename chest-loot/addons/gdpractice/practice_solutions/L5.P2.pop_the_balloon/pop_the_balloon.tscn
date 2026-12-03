@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bp184k8cke6oo"]
+
+[ext_resource type="PackedScene" uid="uid://yqq1k60o3i2s" path="res://addons/gdpractice/practice_solutions/L5.P2.pop_the_balloon/balloon_pop.tscn" id="1_vgw3j"]
+[ext_resource type="PackedScene" uid="uid://cimi6ui4nb8p1" path="res://addons/gdpractice/practice_solutions/L5.P2.pop_the_balloon/background.tscn" id="2_n8y8f"]
+
+[node name="PopTheBalloon" type="Node2D" unique_id=1212473539]
+metadata/_edit_horizontal_guides_ = []
+
+[node name="BalloonPop" parent="." unique_id=478101790 instance=ExtResource("1_vgw3j")]
+
+[node name="Background" parent="." unique_id=376697627 instance=ExtResource("2_n8y8f")]

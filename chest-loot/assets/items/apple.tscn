@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://0i1g0cunmseb"]
+
+[ext_resource type="Script" uid="uid://p2pf6qcjfxmb" path="res://lessons/items/item.gd" id="1_xf7tg"]
+[ext_resource type="Texture2D" uid="uid://bayg35bajtsiq" path="res://lessons/items/apple.png" id="2_47kmu"]
+[ext_resource type="PackedScene" uid="uid://bdooawbxdlh2s" path="res://assets/sparks_particles.tscn" id="3_0inye"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_63pc6"]
+radius = 25.0
+
+[node name="Apple" type="Area2D" unique_id=1966079316 groups=["gem"]]
+collision_layer = 2
+script = ExtResource("1_xf7tg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=850241892]
+position = Vector2(0, -4)
+shape = SubResource("CircleShape2D_63pc6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1745561044]
+position = Vector2(0, -8)
+scale = Vector2(0.729167, 0.729167)
+texture = ExtResource("2_47kmu")
+
+[node name="Sparks" parent="." unique_id=959808740 instance=ExtResource("3_0inye")]

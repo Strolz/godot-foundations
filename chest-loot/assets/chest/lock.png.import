@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bu2jin246nel5"
-path="res://.godot/imported/lock.png-d15abe7731d150e033c3ff89662a0d7d.ctex"
+path="res://.godot/imported/lock.png-6cd20ff8d26fc7dc5fd0172e1a48eed0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://lessons/chest/lock.png"
-dest_files=["res://.godot/imported/lock.png-d15abe7731d150e033c3ff89662a0d7d.ctex"]
+source_file="res://assets/chest/lock.png"
+dest_files=["res://.godot/imported/lock.png-6cd20ff8d26fc7dc5fd0172e1a48eed0.ctex"]
 
 [params]
 

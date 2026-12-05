@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bj788heyfwm0h"]
+
+[ext_resource type="Shader" uid="uid://lio2wmbue2of" path="res://assets/chest/group_outline.gdshader" id="1_yue2o"]
+[ext_resource type="Texture2D" uid="uid://c3hwsm5ugp8qw" path="res://assets/chest/bottom.png" id="2_yhylo"]
+[ext_resource type="Texture2D" uid="uid://bnem1cahhoxdk" path="res://assets/chest/top.png" id="3_w02o5"]
+[ext_resource type="Texture2D" uid="uid://bu2jin246nel5" path="res://assets/chest/lock.png" id="4_ilhio"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i65u2"]
+resource_local_to_scene = true
+shader = ExtResource("1_yue2o")
+shader_parameter/line_color = Color(0, 0, 0, 1)
+shader_parameter/line_thickness = 6.0
+shader_parameter/viewport_scale = Vector2(1, 1)
+
+[node name="Chest" type="Area2D" unique_id=1118098135]
+
+[node name="CanvasGroup" type="CanvasGroup" parent="." unique_id=46616745]
+material = SubResource("ShaderMaterial_i65u2")
+
+[node name="Bottom" type="Sprite2D" parent="CanvasGroup" unique_id=870596257]
+position = Vector2(0, -1)
+texture = ExtResource("2_yhylo")
+
+[node name="Top" type="Sprite2D" parent="CanvasGroup" unique_id=674108693]
+position = Vector2(0, -15)
+texture = ExtResource("3_w02o5")
+
+[node name="Lock" type="Sprite2D" parent="CanvasGroup" unique_id=363493454]
+position = Vector2(1.1920929e-07, 7.0000005)
+scale = Vector2(0.9722223, 0.96250004)
+texture = ExtResource("4_ilhio")

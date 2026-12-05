@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://33w4vrqdhno2" path="res://scripts/chest.gd" id="1_yhylo"]
 [ext_resource type="Shader" uid="uid://lio2wmbue2of" path="res://assets/chest/group_outline.gdshader" id="1_yue2o"]
+[ext_resource type="PackedScene" uid="uid://0i1g0cunmseb" path="res://assets/items/apple.tscn" id="2_kg5gm"]
 [ext_resource type="Texture2D" uid="uid://c3hwsm5ugp8qw" path="res://assets/chest/bottom.png" id="2_yhylo"]
+[ext_resource type="PackedScene" uid="uid://ctqyr0ufyoktk" path="res://assets/items/key.tscn" id="3_8me8i"]
 [ext_resource type="Texture2D" uid="uid://bnem1cahhoxdk" path="res://assets/chest/top.png" id="3_w02o5"]
 [ext_resource type="Texture2D" uid="uid://bu2jin246nel5" path="res://assets/chest/lock.png" id="4_ilhio"]
+[ext_resource type="PackedScene" uid="uid://hdxqgspfcaur" path="res://assets/items/potion.tscn" id="4_lfymr"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_i65u2"]
 resource_local_to_scene = true
@@ -18,6 +21,7 @@ size = Vector2(114, 101)
 
 [node name="Chest" type="Area2D" unique_id=1118098135]
 script = ExtResource("1_yhylo")
+possible_items = Array[PackedScene]([ExtResource("2_kg5gm"), ExtResource("3_8me8i"), ExtResource("4_lfymr")])
 
 [node name="CanvasGroup" type="CanvasGroup" parent="." unique_id=46616745]
 material = SubResource("ShaderMaterial_i65u2")

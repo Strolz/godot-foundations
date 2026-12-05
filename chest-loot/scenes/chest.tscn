@@ -13,6 +13,9 @@ shader_parameter/line_color = Color(0, 0, 0, 1)
 shader_parameter/line_thickness = 6.0
 shader_parameter/viewport_scale = Vector2(1, 1)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pcuxl"]
+size = Vector2(114, 101)
+
 [node name="Chest" type="Area2D" unique_id=1118098135]
 script = ExtResource("1_yhylo")
 
@@ -33,5 +36,7 @@ scale = Vector2(0.9722223, 0.96250004)
 texture = ExtResource("4_ilhio")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2050052653]
+position = Vector2(0, -6.5)
+shape = SubResource("RectangleShape2D_pcuxl")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=37797868]

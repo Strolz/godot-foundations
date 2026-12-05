@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bj788heyfwm0h"]
 
+[ext_resource type="Script" uid="uid://33w4vrqdhno2" path="res://scripts/chest.gd" id="1_yhylo"]
 [ext_resource type="Shader" uid="uid://lio2wmbue2of" path="res://assets/chest/group_outline.gdshader" id="1_yue2o"]
 [ext_resource type="Texture2D" uid="uid://c3hwsm5ugp8qw" path="res://assets/chest/bottom.png" id="2_yhylo"]
 [ext_resource type="Texture2D" uid="uid://bnem1cahhoxdk" path="res://assets/chest/top.png" id="3_w02o5"]
@@ -13,6 +14,7 @@ shader_parameter/line_thickness = 6.0
 shader_parameter/viewport_scale = Vector2(1, 1)
 
 [node name="Chest" type="Area2D" unique_id=1118098135]
+script = ExtResource("1_yhylo")
 
 [node name="CanvasGroup" type="CanvasGroup" parent="." unique_id=46616745]
 material = SubResource("ShaderMaterial_i65u2")
@@ -29,3 +31,7 @@ texture = ExtResource("3_w02o5")
 position = Vector2(1.1920929e-07, 7.0000005)
 scale = Vector2(0.9722223, 0.96250004)
 texture = ExtResource("4_ilhio")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2050052653]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=37797868]

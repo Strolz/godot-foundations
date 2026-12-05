@@ -13,7 +13,7 @@
 resource_local_to_scene = true
 shader = ExtResource("1_yue2o")
 shader_parameter/line_color = Color(0, 0, 0, 1)
-shader_parameter/line_thickness = 6.0
+shader_parameter/line_thickness = 3.0
 shader_parameter/viewport_scale = Vector2(1, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pcuxl"]
@@ -44,3 +44,5 @@ position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_pcuxl")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=37797868]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1567496961]

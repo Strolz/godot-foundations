@@ -58,4 +58,4 @@ boost={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-environment/defaults/default_clear_color=Color(0.115576155, 0.11023212, 0.105635054, 1)
+environment/defaults/default_clear_color=Color(0, 0.27302086, 0.3774563, 1)

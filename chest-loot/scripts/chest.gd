@@ -11,6 +11,7 @@ func _ready() -> void:
 	canvas_group.material.set_shader_parameter("line_thickness", 3.0)
 
 func _on_mouse_entered() -> void:
+	print("entered")
 	canvas_group.material.set_shader_parameter("line_thickness", 6.0)
 	
 	var tween := create_tween()

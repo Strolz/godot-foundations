@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://c1rgncfgjxefj" path="res://assets/dungeon/pillar.png" id="4_qgdyq"]
 [ext_resource type="PackedScene" uid="uid://eundh35r605v" path="res://assets/torch/torch.tscn" id="5_qhthk"]
 [ext_resource type="Texture2D" uid="uid://l0y1k1obencd" path="res://assets/dungeon/spider_web.png" id="6_v1god"]
+[ext_resource type="PackedScene" uid="uid://bj788heyfwm0h" path="res://scenes/chest.tscn" id="7_qhthk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qhthk"]
 texture = ExtResource("1_sym7n")
@@ -216,3 +217,9 @@ mouse_filter = 2
 
 [node name="Camera2D" type="Camera2D" parent="Background" unique_id=586647663]
 position = Vector2(638, 229)
+
+[node name="Chest" parent="Background" unique_id=1118098135 instance=ExtResource("7_qhthk")]
+position = Vector2(457, 320)
+
+[node name="Chest2" parent="Background" unique_id=1368627156 instance=ExtResource("7_qhthk")]
+position = Vector2(740, 314)

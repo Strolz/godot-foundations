@@ -19,6 +19,48 @@ shader_parameter/viewport_scale = Vector2(1, 1)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pcuxl"]
 size = Vector2(114, 101)
 
+[sub_resource type="Animation" id="Animation_kg5gm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasGroup/Top:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -15)]
+}
+
+[sub_resource type="Animation" id="Animation_8me8i"]
+resource_name = "open"
+length = 2.0
+markers = [{
+"color": Color(1, 1, 1, 1),
+"name": &"new_marker",
+"time": 0.0073069036
+}]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasGroup/Top:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -15), Vector2(43, -47), Vector2(86, 41)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lfymr"]
+_data = {
+&"RESET": SubResource("Animation_kg5gm"),
+&"open": SubResource("Animation_8me8i")
+}
+
 [node name="Chest" type="Area2D" unique_id=1118098135]
 script = ExtResource("1_yhylo")
 possible_items = Array[PackedScene]([ExtResource("2_kg5gm"), ExtResource("3_8me8i"), ExtResource("4_lfymr")])
@@ -40,7 +82,10 @@ scale = Vector2(0.9722223, 0.96250004)
 texture = ExtResource("4_ilhio")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2050052653]
+visible = false
 position = Vector2(0, -6.5)
 shape = SubResource("RectangleShape2D_pcuxl")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=37797868]
+libraries/ = SubResource("AnimationLibrary_lfymr")
+speed_scale = 10.0

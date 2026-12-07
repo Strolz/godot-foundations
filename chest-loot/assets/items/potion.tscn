@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://hdxqgspfcaur"]
 
-[ext_resource type="Script" uid="uid://p2pf6qcjfxmb" path="res://lessons/items/item.gd" id="1_5x01y"]
-[ext_resource type="Texture2D" uid="uid://bsiupn6cle8sm" path="res://lessons/items/potion.png" id="2_0nssc"]
+[ext_resource type="Script" uid="uid://p2pf6qcjfxmb" path="res://assets/items/item.gd" id="1_5x01y"]
+[ext_resource type="Texture2D" uid="uid://bsiupn6cle8sm" path="res://assets/items/potion.png" id="2_0nssc"]
 [ext_resource type="PackedScene" uid="uid://bdooawbxdlh2s" path="res://assets/sparks_particles.tscn" id="3_pb56s"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_2nj2t"]
@@ -10,6 +10,7 @@ radius = 34.0147
 [node name="Potion" type="Area2D" unique_id=1943979308 groups=["healing_item"]]
 collision_layer = 2
 script = ExtResource("1_5x01y")
+item_type = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1257865978]
 texture = ExtResource("2_0nssc")

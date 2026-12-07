@@ -206,6 +206,9 @@ position = Vector2(798, 97)
 rotation = 1.5707964
 texture = ExtResource("6_v1god")
 
+[node name="Camera2D" type="Camera2D" parent="Background" unique_id=586647663]
+position = Vector2(638, 229)
+
 [node name="CanvasLayer" type="CanvasLayer" parent="Background" unique_id=1432799282]
 layer = -1
 
@@ -214,9 +217,6 @@ z_index = -10
 offset_right = 1920.0
 offset_bottom = 1080.0
 mouse_filter = 2
-
-[node name="Camera2D" type="Camera2D" parent="Background" unique_id=586647663]
-position = Vector2(638, 229)
 
 [node name="Chest" parent="Background" unique_id=1118098135 instance=ExtResource("7_qhthk")]
 position = Vector2(457, 320)

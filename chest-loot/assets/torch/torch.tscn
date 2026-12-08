@@ -28,7 +28,10 @@ shader_parameter/flame_gradient = SubResource("GradientTexture1D_cnwig")
 shader_parameter/time_scale = 1.0
 shader_parameter/offset = Vector2(0, 0)
 
-[node name="Torch" type="Node2D" unique_id=1858288926]
+[sub_resource type="CircleShape2D" id="CircleShape2D_i65u2"]
+radius = 26.019224
+
+[node name="Torch" type="Area2D" unique_id=1952905178]
 script = ExtResource("1_8rman")
 
 [node name="TorchBody" type="Sprite2D" parent="." unique_id=1981579725]
@@ -40,3 +43,7 @@ material = SubResource("ShaderMaterial_tuqmc")
 position = Vector2(0, -30)
 scale = Vector2(0.28038, 0.28038)
 texture = ExtResource("3_5oi5q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1923311886]
+position = Vector2(1, -17)
+shape = SubResource("CircleShape2D_i65u2")

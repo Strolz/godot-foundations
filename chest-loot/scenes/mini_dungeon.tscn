@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bayg35bajtsiq" path="res://assets/items/apple.png" id="8_v1god"]
 [ext_resource type="Texture2D" uid="uid://cncnriir6hyt1" path="res://assets/items/key.png" id="9_1ftf6"]
 [ext_resource type="Texture2D" uid="uid://bsiupn6cle8sm" path="res://assets/items/potion.png" id="10_wwl1x"]
+[ext_resource type="PackedScene" uid="uid://mt5xiceetps" path="res://assets/bird/bird.tscn" id="12_3w0yu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qhthk"]
 texture = ExtResource("1_sym7n")
@@ -284,3 +285,9 @@ offset_right = 92.0
 offset_bottom = 21.666656
 text = "0"
 label_settings = SubResource("LabelSettings_p617w")
+
+[node name="Bird" parent="." unique_id=556217529 instance=ExtResource("12_3w0yu")]
+position = Vector2(222, 11)
+
+[node name="Bird2" parent="." unique_id=1180468491 instance=ExtResource("12_3w0yu")]
+position = Vector2(915, 130)

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://mt5xiceetps"]
+
+[ext_resource type="Script" uid="uid://4dllek1fvetn" path="res://assets/bird/bird.gd" id="1_6yta1"]
+[ext_resource type="Texture2D" uid="uid://bwhshkk62k3bh" path="res://assets/bird/sparrow.png" id="2_816s4"]
+[ext_resource type="PackedScene" uid="uid://dnetm54guji21" path="res://assets/bird/shadow.tscn" id="3_6b4qr"]
+
+[node name="Bird" type="Node2D" unique_id=556217529]
+script = ExtResource("1_6yta1")
+
+[node name="Sparrow" type="Sprite2D" parent="." unique_id=1624488539]
+texture = ExtResource("2_816s4")
+offset = Vector2(7, -22)
+
+[node name="Shadow" parent="Sparrow" unique_id=1322369287 instance=ExtResource("3_6b4qr")]
+position = Vector2(-1, 0)
+
+[node name="WaitTimer" type="Timer" parent="." unique_id=15383453]

@@ -1,5 +1,7 @@
 extends Area2D
 
+@onready var space = get_parent()
+
 var normal_speed := 800.0
 var max_speed := normal_speed
 var boost_speed := 2000.0
@@ -11,7 +13,6 @@ var health := 100
 var gem_count := 0
 
 func _ready() -> void:
-	get_node("UI/HealthBar").value = health
 	area_entered.connect(_on_area_entered)
 	get_node("BoostTimer").timeout.connect(_on_boost_timer_timeout)
 	get_node("HealthTimer").timeout.connect(_on_health_timer_timeout)
@@ -40,21 +41,22 @@ func _process(delta: float) -> void:
 
 func _on_area_entered(area_that_entered: Area2D) -> void:
 	if area_that_entered.is_in_group("gem"):
-		set_gem_count(gem_count + 1)
+		set_gem_count()
 	elif area_that_entered.is_in_group("healing_item"):
-		set_health(health + 10)
+		set_health()
 
-func set_gem_count(new_gem_count: int) -> void:
-	gem_count = new_gem_count
-	get_node("UI/GemCount").text = "x" + str(gem_count)
+func set_gem_count():
+	space.gem_count += 1
+	space.update_UI()
 
-func set_health(new_health: int) -> void:
-	health = new_health
-	get_node("UI/HealthBar").value = health
-	if health <= 0:
-		health = 0
+func set_health():
+	space.health += 10
+	if space.health <= 0:
+		space.health = 0
+	space.update_UI()
 
 func _on_boost_timer_timeout() -> void:
 	max_speed = normal_speed
 func _on_health_timer_timeout() -> void:
-	set_health(health - 10)
+	space.health -= 10
+	space.update_UI()

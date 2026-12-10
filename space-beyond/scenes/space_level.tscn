@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://qqs6opp3a04l"]
 
 [ext_resource type="PackedScene" uid="uid://bxfevggvxo634" path="res://assets/backgrounds/space_background.tscn" id="1_0rfjx"]
+[ext_resource type="Script" uid="uid://bcbds87rvk7tn" path="res://scripts/space_level.gd" id="1_ng7rl"]
 [ext_resource type="PackedScene" uid="uid://rnivak6kqf6r" path="res://scenes/ship.tscn" id="3_0afys"]
 [ext_resource type="PackedScene" uid="uid://byqsaaood1p24" path="res://scenes/random_item_placer.tscn" id="3_ng7rl"]
+[ext_resource type="Texture2D" uid="uid://d0bh8am2qd005" path="res://assets/collectibles/gem_icon.png" id="5_35k30"]
 
 [node name="space_level" type="Node2D" unique_id=1639314105]
+script = ExtResource("1_ng7rl")
 
 [node name="Ship" parent="." unique_id=262088654 instance=ExtResource("3_0afys")]
 position = Vector2(585, 321)
@@ -28,8 +31,13 @@ offset_bottom = 58.0
 show_percentage = false
 
 [node name="Gem" type="Sprite2D" parent="UI" unique_id=1581705456]
+position = Vector2(40, 58)
+texture = ExtResource("5_35k30")
 
 [node name="GemCount" type="Label" parent="UI" unique_id=1533118176]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 71.0
+offset_top = 58.0
+offset_right = 111.0
+offset_bottom = 81.0
+text = "x0"

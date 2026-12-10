@@ -30,9 +30,9 @@ func play_floating_animation() -> void:
 
 func _input_event(viewport: Viewport, event: InputEvent, shape_idx: int) -> void:
 	var event_is_mouse_click: bool = (
-		event is InputEventMouseButton and
-		event.button_index == MOUSE_BUTTON_LEFT and 
-		event.is_pressed()
+		event is InputEventMouseButton 
+		and event.button_index == MOUSE_BUTTON_LEFT 
+		and event.is_pressed()
 	)
 	
 	if event_is_mouse_click:

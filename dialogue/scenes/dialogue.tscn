@@ -1,7 +1,26 @@
 [gd_scene format=3 uid="uid://d4i3lj43fbqlq"]
 
+[ext_resource type="Shader" uid="uid://cs15e2hgd2lan" path="res://assets/sliding_background.gdshader" id="1_3n4vj"]
+[ext_resource type="Texture2D" uid="uid://bnly1gkbxw6b5" path="res://assets/bubble_pattern.png" id="2_bfpow"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i65u2"]
+shader = ExtResource("1_3n4vj")
+shader_parameter/pattern_sampler = ExtResource("2_bfpow")
+shader_parameter/bg_color = Color(0.21711034, 0.19339913, 0.025306908, 1)
+shader_parameter/pattern_color = Color(0.99607843, 0.8784314, 0.5647059, 1)
+shader_parameter/pattern_size = 250.0
+
 [node name="Dialogue" type="Control" unique_id=195514485]
 layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=1460200335]
+material = SubResource("ShaderMaterial_i65u2")
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

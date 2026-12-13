@@ -11,3 +11,18 @@ var dialogue_items : Array[String] = [
 ]
 
 var current_item_index := 0
+
+func _ready() -> void:
+	show_text()
+	next_button.pressed.connect(advance)
+
+func show_text() -> void:
+	var current_item := dialogue_items[current_item_index]
+	rich_text_label.text = current_item
+
+func advance() -> void:
+	current_item_index += 1
+	if dialogue_items.size() > current_item_index:
+		show_text()
+	else: 
+		get_tree().quit()

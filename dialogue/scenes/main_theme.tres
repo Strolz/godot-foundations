@@ -1,0 +1,40 @@
+[gd_resource type="Theme" format=3 uid="uid://b2qytel5tejed"]
+
+[ext_resource type="StyleBox" uid="uid://88ev73s2c2d0" path="res://scenes/button_black.tres" id="1_7h41l"]
+[ext_resource type="StyleBox" uid="uid://dyifkerji4ssi" path="res://scenes/button_grey.tres" id="2_mvgv6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mvgv6"]
+content_margin_left = 22.0
+content_margin_top = 15.0
+content_margin_right = 22.0
+content_margin_bottom = 18.0
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 48
+corner_radius_top_right = 48
+corner_radius_bottom_right = 48
+corner_radius_bottom_left = 48
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dt2j8"]
+content_margin_left = 15.0
+content_margin_top = 25.0
+bg_color = Color(0, 0.803438, 0.8459268, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+default_font_size = 48
+Button/styles/disabled = ExtResource("1_7h41l")
+Button/styles/focus = SubResource("StyleBoxFlat_mvgv6")
+Button/styles/hover = ExtResource("2_mvgv6")
+Button/styles/hover_pressed = ExtResource("2_mvgv6")
+Button/styles/normal = ExtResource("1_7h41l")
+Button/styles/pressed = ExtResource("2_mvgv6")
+RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
+RichTextLabel/styles/normal = SubResource("StyleBoxFlat_dt2j8")

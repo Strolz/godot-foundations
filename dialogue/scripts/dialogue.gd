@@ -2,6 +2,7 @@ extends Control
 
 @onready var rich_text_label: RichTextLabel = %RichTextLabel
 @onready var next_button: Button = %NextButton
+@onready var audio_stream_player: AudioStreamPlayer2D = %AudioStreamPlayer2D
 
 var dialogue_items : Array[String] = [
 	"Roses are red",
@@ -23,8 +24,14 @@ func show_text() -> void:
 	rich_text_label.visible_ratio = 0.0
 	
 	var tween := create_tween()
-	var duration := 1.2
+	var duration := current_item.length() / 20.0
 	tween.tween_property(rich_text_label, "visible_ratio", 1.0, duration)
+	
+	var sound_max_offset := audio_stream_player.stream.get_length() - duration
+	var sound_start_position := randf() * sound_max_offset
+	audio_stream_player.play(sound_start_position)
+	
+	tween.finished.connect(audio_stream_player.stop)
 
 func advance() -> void:
 	current_item_index += 1

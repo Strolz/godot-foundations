@@ -2,11 +2,8 @@ extends Control
 
 @onready var body: TextureRect = %Body
 @onready var expression: TextureRect = %Expressions
-@onready var button_sophia: Button = %ButtonSophia
-@onready var button_pink: Button = %ButtonPink
-@onready var button_regular: Button = %ButtonRegular
-@onready var button_sad: Button = %ButtonSad
-@onready var button_happy: Button = %ButtonHappy
+@onready var row_bodies: HBoxContainer = %RowBodies
+@onready var row_expressions: HBoxContainer = %RowExpressions
 
 var bodies := {
 	"sophia": preload("res://assets/sophia.png"),
@@ -16,29 +13,34 @@ var bodies := {
 var expressions := {
 	"happy": preload("res://assets/emotion_happy.png"),
 	"regular": preload("res://assets/emotion_regular.png"),
-	"sad": preload("res://assets/emotion_sad.png")
-}
+	"sad": preload("res://assets/emotion_sad.png"),
+	"angry": preload("uid://b2r3y8hgvp3bs")
+}	
 
 func _ready() -> void:
-	body.texture = bodies["pink"]
-	expression.texture = expressions["happy"]
+	create_buttons()
+	create_expressions()
 	
-	button_sophia.pressed.connect(func() -> void:
-		body.texture = bodies["sophia"]
-	)
+func create_buttons() -> void:
+	for current_body: String in bodies:
+		var button := Button.new()
+		row_bodies.add_child(button)
+		
+		var key := current_body
+		button.text = key.capitalize()
+		
+		button.pressed.connect(func() -> void:
+			body.texture = bodies[key]
+		)
 
-	button_pink.pressed.connect(func() -> void:	
-		body.texture = bodies["pink"]
-	)
-	
-	button_regular.pressed.connect(func() -> void:
-		expression.texture = expressions["regular"]
-	)
-	
-	button_sad.pressed.connect(func() -> void:
-		expression.texture = expressions["sad"]
-	)
-	
-	button_happy.pressed.connect(func() -> void:
-		expression.texture = expressions["happy"]
-	)
+func create_expressions() -> void:
+	for current_expression: String in expressions:
+		var button := Button.new()
+		row_expressions.add_child(button)
+		
+		var key := current_expression
+		button.text = key.capitalize()
+		
+		button.pressed.connect(func() -> void:
+			expression.texture = expressions[key]
+		)

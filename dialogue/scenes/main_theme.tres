@@ -36,5 +36,7 @@ Button/styles/hover = ExtResource("2_mvgv6")
 Button/styles/hover_pressed = ExtResource("2_mvgv6")
 Button/styles/normal = ExtResource("1_7h41l")
 Button/styles/pressed = ExtResource("2_mvgv6")
+HBoxContainer/constants/separation = 10
 RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
 RichTextLabel/styles/normal = SubResource("StyleBoxFlat_dt2j8")
+VBoxContainer/constants/separation = 10

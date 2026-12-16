@@ -35,6 +35,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Body" type="TextureRect" parent="." unique_id=12446193]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -46,7 +47,7 @@ texture = ExtResource("3_bfpow")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Expressions" type="TextureRect" parent="Body" unique_id=414059811]
+[node name="Expression" type="TextureRect" parent="Body" unique_id=414059811]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

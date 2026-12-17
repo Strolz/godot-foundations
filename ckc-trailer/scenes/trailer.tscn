@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cc1ldcsdf4pht"]
 
 [ext_resource type="Theme" uid="uid://ba7yi52ycx00r" path="res://themes/text_theme.tres" id="1_o4ax3"]
+[ext_resource type="Script" uid="uid://dd2qfm8dlnrx5" path="res://scripts/trailer.gd" id="2_7wnag"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i65u2"]
 bg_color = Color(0, 0, 0, 1)
@@ -15,6 +16,7 @@ anchors_preset = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
 theme = ExtResource("1_o4ax3")
+script = ExtResource("2_7wnag")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=327473460]
 layout_mode = 1

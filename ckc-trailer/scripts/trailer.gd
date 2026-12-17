@@ -4,6 +4,10 @@ extends Control
 @onready var slide_2: TextureRect = %Slide2
 @onready var rich_text_label_center: RichTextLabel = %RichTextLabelCenter
 @onready var rich_text_label_lower: RichTextLabel = %RichTextLabelLower
+@onready var slide_timer: Timer = $SlideTimer
+@onready var chloe_bear: AudioStreamPlayer2D = $ChloeBear
+@onready var background_music: AudioStreamPlayer2D = $BackgroundMusic
+
 
 var slide_deck := {
 	"first_slide": preload("res://assets/slides/CKC-Demo1.png"),
@@ -36,4 +40,31 @@ var slides: Array[Dictionary] = [
 
 var current_slide_index := 0
 
- 
+func _ready() -> void:
+	background_music.play()
+	slide_timer.timeout.connect(show_slide)
+	show_slide()
+
+func show_slide() -> void:
+	var current_slide := slides[current_slide_index]
+	
+	if current_slide_index == 0:
+		rich_text_label_center.text = current_slide["text"]
+		chloe_bear.play()
+		
+	elif current_slide_index >= 1 && current_slide_index < slides.size() - 1:
+		rich_text_label_center.visible = false
+		rich_text_label_lower.text = current_slide["text"]
+		slide_1.texture = current_slide["slide"]
+	elif current_slide_index == slides.size() - 1:
+		current_slide_index = slides.size() - 1
+		rich_text_label_lower.visible = false
+		slide_1.visible = false
+		slide_2.texture = current_slide["slide"]
+		rich_text_label_center.text = current_slide["text"]
+		rich_text_label_center.visible = true
+		slide_timer.stop()
+
+	current_slide_index += 1
+
+	

@@ -2,6 +2,8 @@
 
 [ext_resource type="Theme" uid="uid://ba7yi52ycx00r" path="res://themes/text_theme.tres" id="1_o4ax3"]
 [ext_resource type="Script" uid="uid://dd2qfm8dlnrx5" path="res://scripts/trailer.gd" id="2_7wnag"]
+[ext_resource type="AudioStream" uid="uid://clp6c2cdmfti4" path="res://assets/audio/chloe-bear1.ogg" id="3_h23np"]
+[ext_resource type="AudioStream" uid="uid://m6gysqjdm5rg" path="res://assets/audio/chill-music.ogg" id="4_uprws"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i65u2"]
 bg_color = Color(0, 0, 0, 1)
@@ -89,3 +91,15 @@ grow_vertical = 0
 theme_override_font_sizes/normal_font_size = 70
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="SlideTimer" type="Timer" parent="." unique_id=471223675]
+wait_time = 10.0
+autostart = true
+
+[node name="ChloeBear" type="AudioStreamPlayer2D" parent="." unique_id=1310129851]
+stream = ExtResource("3_h23np")
+volume_db = 20.0
+
+[node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1926492986]
+stream = ExtResource("4_uprws")
+volume_db = 10.0

@@ -15,6 +15,12 @@ shader_parameter/bg_color = Color(0.21711034, 0.19339913, 0.025306908, 1)
 shader_parameter/pattern_color = Color(0.99607843, 0.8784314, 0.5647059, 1)
 shader_parameter/pattern_size = 250.0
 
+[sub_resource type="InputEventAction" id="InputEventAction_6een4"]
+action = &"advance_text"
+
+[sub_resource type="Shortcut" id="Shortcut_xsym6"]
+events = [SubResource("InputEventAction_6een4")]
+
 [node name="Dialogue" type="Control" unique_id=195514485]
 layout_mode = 3
 anchors_preset = 15
@@ -90,6 +96,7 @@ offset_right = -24.0
 offset_bottom = -24.0
 grow_horizontal = 0
 grow_vertical = 0
+shortcut = SubResource("Shortcut_xsym6")
 text = "next"
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=519076720]

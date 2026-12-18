@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://b2qytel5tejed"]
 
-[ext_resource type="StyleBox" uid="uid://88ev73s2c2d0" path="res://scenes/button_black.tres" id="1_7h41l"]
-[ext_resource type="StyleBox" uid="uid://dyifkerji4ssi" path="res://scenes/button_grey.tres" id="2_mvgv6"]
+[ext_resource type="StyleBox" uid="uid://88ev73s2c2d0" path="res://themes/button_black.tres" id="1_7h41l"]
+[ext_resource type="StyleBox" uid="uid://dyifkerji4ssi" path="res://themes/button_grey.tres" id="2_mvgv6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mvgv6"]
 content_margin_left = 22.0

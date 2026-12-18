@@ -6,6 +6,11 @@ extends Control
 @onready var body: TextureRect = %Body
 @onready var expression: TextureRect = $Body/Expression
 
+var bodies := {
+	"sophia": preload("res://assets/sophia.png"),
+	"pink": preload("res://assets/pink.png")
+}
+
 var expressions := {
 	"happy": preload("res://assets/emotion_happy.png"),
 	"regular": preload("res://assets/emotion_regular.png"),
@@ -16,18 +21,22 @@ var dialogue_items: Array[Dictionary] = [
 	{
 		"expression": expressions["regular"],
 		"text": "Roses are red",
+		"character": bodies["pink"]
 	},
 	{
 		"expression": expressions["sad"],
 		"text": "Violets are blue",
+		"character": bodies["sophia"]
 	},
 	{
 		"expression": expressions["happy"],
 		"text": "I'm learning about Arrays",
+		"character": bodies["pink"]
 	},
 	{
 		"expression": expressions["regular"],
 		"text": "And so are you!",
+		"character": bodies["sophia"]
 	},
 ]
 
@@ -39,6 +48,7 @@ func _ready() -> void:
 
 func show_text() -> void:
 	var current_item := dialogue_items[current_item_index]
+	body.texture = current_item["character"]
 	rich_text_label.text = current_item["text"]
 	expression.texture = current_item["expression"]
 	

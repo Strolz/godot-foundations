@@ -80,6 +80,7 @@ offset_right = -203.0
 offset_bottom = -575.0
 grow_horizontal = 2
 grow_vertical = 2
+bbcode_enabled = true
 text = "Hello World!"
 
 [node name="NextButton" type="Button" parent="." unique_id=655876177]

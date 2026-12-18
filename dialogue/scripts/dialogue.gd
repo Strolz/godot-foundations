@@ -20,7 +20,7 @@ var expressions := {
 var dialogue_items: Array[Dictionary] = [
 	{
 		"expression": expressions["regular"],
-		"text": "Roses are red",
+		"text": "[b]Roses are red[/b]",
 		"character": bodies["pink"]
 	},
 	{
@@ -35,7 +35,7 @@ var dialogue_items: Array[Dictionary] = [
 	},
 	{
 		"expression": expressions["regular"],
-		"text": "And so are you!",
+		"text": "[tornado freq=3.0][rainbow val=1.0]And so are you![/rainbow][/tornado]",
 		"character": bodies["sophia"]
 	},
 ]
@@ -55,15 +55,15 @@ func show_text() -> void:
 	rich_text_label.visible_ratio = 0.0
 	
 	var tween := create_tween()
-	var duration: float = current_item["text"].length() / 20.0
+	var duration: float = rich_text_label.get_parsed_text().length() / 20.0
 	tween.tween_property(rich_text_label, "visible_ratio", 1.0, duration)
 	
 	var sound_max_offset := audio_stream_player.stream.get_length() - duration
 	var sound_start_position := randf() * sound_max_offset
 	audio_stream_player.play(sound_start_position)
+	tween.finished.connect(audio_stream_player.stop)
 	
 	next_button.disabled = true
-	tween.finished.connect(audio_stream_player.stop)
 	tween.finished.connect(func() -> void:
 		next_button.disabled = false
 	)

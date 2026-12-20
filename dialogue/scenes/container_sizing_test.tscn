@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://c4rqr65vbt0jf"]
 
-[ext_resource type="Theme" uid="uid://cshg3sgf0xxq" path="res://assets/main_theme.tres" id="1_vxmmq"]
+[ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_liixe"]
 
 [node name="ContainerTest" type="VBoxContainer" unique_id=1842680718]
 offset_right = 1917.0
-offset_bottom = 1636.0
-theme = ExtResource("1_vxmmq")
+offset_bottom = 1196.0
+theme = ExtResource("1_liixe")
 
 [node name="Label" type="Label" parent="." unique_id=1896809154]
 layout_mode = 2
@@ -16,14 +16,17 @@ layout_mode = 2
 
 [node name="Button" type="Button" parent="HBoxContainer" unique_id=62904756]
 layout_mode = 2
+size_flags_horizontal = 0
 text = "Default"
 
 [node name="Button2" type="Button" parent="HBoxContainer" unique_id=1063958505]
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Default"
 
 [node name="Button3" type="Button" parent="HBoxContainer" unique_id=699046641]
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Default"
 
 [node name="HSeparator" type="HSeparator" parent="." unique_id=2036800403]

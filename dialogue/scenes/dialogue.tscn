@@ -70,7 +70,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 1003.0
+offset_left = 855.0
 offset_top = 95.0
 offset_right = -203.0
 offset_bottom = -235.0
@@ -84,7 +84,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 2
 bbcode_enabled = true
-text = "Test"
+text = "Test we didnt have no sidewalks when I was a kid test test test "
 fit_content = true
 
 [node name="ActionButtonsContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=2137279040]

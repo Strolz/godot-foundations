@@ -19,14 +19,12 @@ corner_radius_top_right = 48
 corner_radius_bottom_right = 48
 corner_radius_bottom_left = 48
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dt2j8"]
-content_margin_left = 15.0
-content_margin_top = 25.0
-bg_color = Color(0, 0.803438, 0.8459268, 1)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p617w"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(1.347661e-06, 0.82950485, 0.95667917, 1)
 
 [resource]
 default_font_size = 48
@@ -38,5 +36,5 @@ Button/styles/normal = ExtResource("1_7h41l")
 Button/styles/pressed = ExtResource("2_mvgv6")
 HBoxContainer/constants/separation = 10
 RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
-RichTextLabel/styles/normal = SubResource("StyleBoxFlat_dt2j8")
+RichTextLabel/styles/normal = SubResource("StyleBoxFlat_p617w")
 VBoxContainer/constants/separation = 10

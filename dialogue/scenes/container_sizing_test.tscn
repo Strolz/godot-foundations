@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://c4rqr65vbt0jf"]
+
+[ext_resource type="Theme" uid="uid://cshg3sgf0xxq" path="res://assets/main_theme.tres" id="1_vxmmq"]
+
+[node name="ContainerTest" type="VBoxContainer" unique_id=1842680718]
+offset_right = 1917.0
+offset_bottom = 1636.0
+theme = ExtResource("1_vxmmq")
+
+[node name="Label" type="Label" parent="." unique_id=1896809154]
+layout_mode = 2
+text = "Example 1: All Default"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=901313556]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=62904756]
+layout_mode = 2
+text = "Default"
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1063958505]
+layout_mode = 2
+text = "Default"
+
+[node name="Button3" type="Button" parent="HBoxContainer" unique_id=699046641]
+layout_mode = 2
+text = "Default"
+
+[node name="HSeparator" type="HSeparator" parent="." unique_id=2036800403]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="." unique_id=1134405190]
+layout_mode = 2
+text = "Example 2: All Fill + One Expanded"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=1305356119]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer2" unique_id=1588678748]
+layout_mode = 2
+text = "Default"
+
+[node name="Button2" type="Button" parent="HBoxContainer2" unique_id=1266593298]
+layout_mode = 2
+text = "Default"
+
+[node name="Button3" type="Button" parent="HBoxContainer2" unique_id=1549893490]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="HSeparator2" type="HSeparator" parent="." unique_id=208624575]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="." unique_id=1869228868]
+layout_mode = 2
+text = "Example 3: All Fill +  All Expanded"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="." unique_id=1281737655]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer3" unique_id=283455882]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="Button2" type="Button" parent="HBoxContainer3" unique_id=1670526474]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="Button3" type="Button" parent="HBoxContainer3" unique_id=210913905]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="HSeparator3" type="HSeparator" parent="." unique_id=1164674710]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="." unique_id=1745111486]
+layout_mode = 2
+text = "Example 4: All Expanded, but first button has \"Shrink Begin\""
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="." unique_id=1266532750]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer4" unique_id=290283460]
+layout_mode = 2
+size_flags_horizontal = 2
+text = "Shrink + Expand"
+
+[node name="Button2" type="Button" parent="HBoxContainer4" unique_id=1488982705]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="Button3" type="Button" parent="HBoxContainer4" unique_id=137968064]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="HSeparator4" type="HSeparator" parent="." unique_id=1662251724]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="." unique_id=2105187419]
+layout_mode = 2
+text = "Example 5: All Fill + Expanded, but first button has a \"Stretch Ratio\" of 0.5"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="." unique_id=538536575]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer5" unique_id=722199339]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+text = "Fill + Expand"
+
+[node name="Button3" type="Button" parent="HBoxContainer5" unique_id=111692349]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fill + Expand"
+
+[node name="HSeparator5" type="HSeparator" parent="." unique_id=223051234]
+layout_mode = 2
+
+[node name="Label6" type="Label" parent="." unique_id=1361073348]
+layout_mode = 2
+text = "Example 6: All Expanded + All have \"Shrink Center\""
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="." unique_id=1346454472]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer6" unique_id=1921851352]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Shrink + Expand"
+
+[node name="Button2" type="Button" parent="HBoxContainer6" unique_id=1730654838]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Shrink + Expand"
+
+[node name="Button3" type="Button" parent="HBoxContainer6" unique_id=1891674397]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Shrink + Expand"
+
+[node name="HSeparator6" type="HSeparator" parent="." unique_id=1939284170]
+layout_mode = 2

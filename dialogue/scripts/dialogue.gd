@@ -17,7 +17,7 @@ var expressions := {
 	"sad": preload("res://assets/emotion_sad.png"),
 }
 
-var dialogue_items: Array[Dictionary] = [
+@export var dialogue_items: Array[Dictionary] = [
 	{
 		"expression": expressions["regular"],
 		"text": "[b]Roses are red[/b]",

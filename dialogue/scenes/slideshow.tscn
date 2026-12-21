@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://bqls3o5daeu2s"]
 
-[ext_resource type="Theme" uid="uid://cshg3sgf0xxq" path="res://assets/main_theme.tres" id="1_628t2"]
-[ext_resource type="Script" uid="uid://cheh7b73m0fds" path="res://lessons/slideshow.gd" id="2_wbt3f"]
-[ext_resource type="Shader" uid="uid://dm7717xxg836f" path="res://assets/sliding_background.gdshader" id="3_qyyxv"]
+[ext_resource type="Script" uid="uid://ybn44w80ncnu" path="res://scripts/slideshow.gd" id="1_liubf"]
+[ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_n6j1h"]
+[ext_resource type="Shader" uid="uid://cs15e2hgd2lan" path="res://assets/sliding_background.gdshader" id="3_qyyxv"]
 [ext_resource type="Texture2D" uid="uid://bnly1gkbxw6b5" path="res://assets/bubble_pattern.png" id="4_s7o0p"]
 [ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="5_omd3l"]
 [ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="6_vfoky"]
-[ext_resource type="AudioStream" uid="uid://chgko4hmxwxu5" path="res://assets/talking_synth.ogg" id="7_nppuw"]
+[ext_resource type="AudioStream" uid="uid://bafjgt7eu3x5a" path="res://assets/talking_synth.ogg" id="7_nppuw"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_efgpg"]
 shader = ExtResource("3_qyyxv")
@@ -28,8 +28,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_628t2")
-script = ExtResource("2_wbt3f")
+theme = ExtResource("1_n6j1h")
+script = ExtResource("1_liubf")
 
 [node name="Background" type="ColorRect" parent="." unique_id=1091620265]
 material = SubResource("ShaderMaterial_efgpg")

@@ -1,11 +1,5 @@
 extends Control
 
-@onready var rich_text_label: RichTextLabel = %RichTextLabel
-@onready var next_button: Button = %NextButton
-@onready var audio_stream_player: AudioStreamPlayer2D = %AudioStreamPlayer2D
-@onready var body: TextureRect = %Body
-@onready var expression: TextureRect = $Body/Expression
-
 var bodies := {
 	"sophia": preload("res://assets/sophia.png"),
 	"pink": preload("res://assets/pink.png")
@@ -40,14 +34,17 @@ var expressions := {
 	},
 ]
 
-var current_item_index := 0
+@onready var rich_text_label: RichTextLabel = %RichTextLabel
+@onready var audio_stream_player: AudioStreamPlayer2D = %AudioStreamPlayer2D
+@onready var body: TextureRect = %Body
+@onready var expression: TextureRect = $Body/Expression
+@onready var action_buttons_container: VBoxContainer = %ActionButtonsContainer
 
 func _ready() -> void:
-	show_text()
-	next_button.pressed.connect(advance)
+	show_text(0)
 
-func show_text() -> void:
-	var current_item := dialogue_items[current_item_index]
+func show_text(current_item_index: int) -> void:
+	var current_item := dialogue_items[current_item_index] 
 	body.texture = current_item["character"]
 	rich_text_label.text = current_item["text"]
 	expression.texture = current_item["expression"]
@@ -63,19 +60,7 @@ func show_text() -> void:
 	audio_stream_player.play(sound_start_position)
 	tween.finished.connect(audio_stream_player.stop)
 	
-	next_button.disabled = true
-	tween.finished.connect(func() -> void:
-		next_button.disabled = false
-	)
-	
 	slide_in()
-	
-func advance() -> void:
-	current_item_index += 1
-	if dialogue_items.size() > current_item_index:
-		show_text()
-	else: 
-		get_tree().quit()
 
 func slide_in() -> void:
 	var tween := create_tween()

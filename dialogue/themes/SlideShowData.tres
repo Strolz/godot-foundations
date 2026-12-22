@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="SlideShowData" format=3 uid="uid://brlklgkbw14q2"]
+
+[ext_resource type="Script" uid="uid://cq6dpslmpmfjd" path="res://scripts/slideshow_entry.gd" id="1_aq0cx"]
+[ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="2_jsbbg"]
+[ext_resource type="Texture2D" uid="uid://vb24hfgkeyti" path="res://assets/pink.png" id="2_w3lfe"]
+[ext_resource type="Texture2D" uid="uid://dchimpdsnda13" path="res://assets/emotion_happy.png" id="3_8xv2x"]
+[ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="3_w3lfe"]
+[ext_resource type="Texture2D" uid="uid://bhinvhx75etr2" path="res://assets/emotion_sad.png" id="4_8xv2x"]
+[ext_resource type="Script" uid="uid://4tnjxftgcqus" path="res://scripts/SlideShowData.gd" id="5_o1hgv"]
+
+[sub_resource type="Resource" id="Resource_3jqto"]
+script = ExtResource("1_aq0cx")
+expression = ExtResource("3_8xv2x")
+character = ExtResource("2_w3lfe")
+text = "Hello and welcome back !"
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
+
+[sub_resource type="Resource" id="Resource_1let4"]
+script = ExtResource("1_aq0cx")
+expression = ExtResource("3_w3lfe")
+character = ExtResource("2_jsbbg")
+text = "Ya here I am! "
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
+
+[sub_resource type="Resource" id="Resource_epleg"]
+script = ExtResource("1_aq0cx")
+expression = ExtResource("4_8xv2x")
+character = ExtResource("2_w3lfe")
+text = "I guess we will have to do this again lol!"
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
+
+[resource]
+script = ExtResource("5_o1hgv")
+dialogue_items = Array[ExtResource("1_aq0cx")]([SubResource("Resource_3jqto"), SubResource("Resource_1let4"), SubResource("Resource_epleg")])

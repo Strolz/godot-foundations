@@ -4,7 +4,7 @@ extends Control
 ## - expression: a [code]Texture[/code] containing an expression
 ## - text: a [code]String[/code] containing the text the character says
 ## - character: a [code]Texture[/code] representing the character
-@export var dialogue_items: Array[SlideShowEntry] = []
+@export var dialogue_data: SlideShowData
 
 var current_item_index := 0
 
@@ -28,7 +28,7 @@ func _ready() -> void:
 ## Draws the current text to the rich text element
 func show_text() -> void:
 	# We retrieve the current item from the array
-	var current_item := dialogue_items[current_item_index]
+	var current_item := dialogue_data.dialogue_items[current_item_index]
 	# from the item, we extract the properties.
 	# We set the text to the rich text control
 	# And we set the appropriate expression texture
@@ -71,7 +71,7 @@ func show_text() -> void:
 func advance() -> void:
 	# We increment the slide amount by 1
 	current_item_index += 1
-	if current_item_index == dialogue_items.size():
+	if current_item_index == dialogue_data.dialogue_items.size():
 		# if we reached the last slide, quit
 		get_tree().quit()
 	else:

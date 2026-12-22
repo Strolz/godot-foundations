@@ -2,11 +2,31 @@
 
 [ext_resource type="Script" uid="uid://ybn44w80ncnu" path="res://scripts/slideshow.gd" id="1_liubf"]
 [ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_n6j1h"]
+[ext_resource type="Script" uid="uid://cq6dpslmpmfjd" path="res://scripts/slideshow_entry.gd" id="3_b861v"]
 [ext_resource type="Shader" uid="uid://cs15e2hgd2lan" path="res://assets/sliding_background.gdshader" id="3_qyyxv"]
+[ext_resource type="Texture2D" uid="uid://vb24hfgkeyti" path="res://assets/pink.png" id="4_3jqto"]
 [ext_resource type="Texture2D" uid="uid://bnly1gkbxw6b5" path="res://assets/bubble_pattern.png" id="4_s7o0p"]
+[ext_resource type="Texture2D" uid="uid://dchimpdsnda13" path="res://assets/emotion_happy.png" id="5_1let4"]
 [ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="5_omd3l"]
+[ext_resource type="Texture2D" uid="uid://bhinvhx75etr2" path="res://assets/emotion_sad.png" id="6_epleg"]
 [ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="6_vfoky"]
 [ext_resource type="AudioStream" uid="uid://bafjgt7eu3x5a" path="res://assets/talking_synth.ogg" id="7_nppuw"]
+
+[sub_resource type="Resource" id="Resource_x1cjp"]
+script = ExtResource("3_b861v")
+text = "I've decided to use [wave]Resources[/wave]!"
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
+
+[sub_resource type="Resource" id="Resource_tp716"]
+script = ExtResource("3_b861v")
+expression = ExtResource("6_epleg")
+text = "And now my properties are all well typed!"
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
+
+[sub_resource type="Resource" id="Resource_03vpb"]
+script = ExtResource("3_b861v")
+text = "It feels [tornado]Fancy![/tornado]."
+metadata/_custom_type_script = "uid://cq6dpslmpmfjd"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_efgpg"]
 shader = ExtResource("3_qyyxv")
@@ -30,6 +50,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_n6j1h")
 script = ExtResource("1_liubf")
+dialogue_items = Array[ExtResource("3_b861v")]([SubResource("Resource_x1cjp"), SubResource("Resource_tp716"), SubResource("Resource_03vpb")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1091620265]
 material = SubResource("ShaderMaterial_efgpg")

@@ -4,9 +4,68 @@
 [ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_led2e"]
 [ext_resource type="Texture2D" uid="uid://bnly1gkbxw6b5" path="res://assets/bubble_pattern.png" id="2_bfpow"]
 [ext_resource type="Script" uid="uid://b1n7snjoympp" path="res://scripts/dialogue.gd" id="2_vogiq"]
+[ext_resource type="Script" uid="uid://8f2f7e1eoahf" path="res://scripts/DialogueChoice.gd" id="3_03vpb"]
 [ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="3_bfpow"]
+[ext_resource type="Texture2D" uid="uid://vb24hfgkeyti" path="res://assets/pink.png" id="3_sv5jy"]
+[ext_resource type="Script" uid="uid://pp0hweyo2xia" path="res://scripts/dialogue_item.gd" id="4_ccu7b"]
 [ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="4_fyky8"]
 [ext_resource type="AudioStream" uid="uid://bafjgt7eu3x5a" path="res://assets/talking_synth.ogg" id="7_x1cjp"]
+[ext_resource type="Texture2D" uid="uid://dchimpdsnda13" path="res://assets/emotion_happy.png" id="8_ocawk"]
+[ext_resource type="Texture2D" uid="uid://bhinvhx75etr2" path="res://assets/emotion_sad.png" id="9_5ih08"]
+
+[sub_resource type="Resource" id="Resource_noxhw"]
+script = ExtResource("3_03vpb")
+text = "No is she here ?"
+target_line_idx = 1
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_sv5jy"]
+script = ExtResource("3_03vpb")
+text = "fuck this im out of here "
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_d2kxg"]
+script = ExtResource("4_ccu7b")
+choices = Array[ExtResource("3_03vpb")]([SubResource("Resource_noxhw"), SubResource("Resource_sv5jy")])
+expression = ExtResource("4_fyky8")
+character = ExtResource("3_sv5jy")
+text = "Welcome! Here we are again today Im pink, have you met sophia?!"
+metadata/_custom_type_script = "uid://pp0hweyo2xia"
+
+[sub_resource type="Resource" id="Resource_1g5py"]
+script = ExtResource("3_03vpb")
+text = "Ya lets do it !"
+target_line_idx = 2
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_ocawk"]
+script = ExtResource("3_03vpb")
+text = "Actually I forgot my wallet"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_sqv3f"]
+script = ExtResource("4_ccu7b")
+choices = Array[ExtResource("3_03vpb")]([SubResource("Resource_1g5py"), SubResource("Resource_ocawk")])
+expression = ExtResource("8_ocawk")
+character = ExtResource("3_bfpow")
+text = "Yup! I'm right here, nice to meet you! Did you want to start now?"
+metadata/_custom_type_script = "uid://pp0hweyo2xia"
+
+[sub_resource type="Resource" id="Resource_ch7if"]
+script = ExtResource("3_03vpb")
+text = "Cool see you then"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_5ih08"]
+script = ExtResource("4_ccu7b")
+choices = Array[ExtResource("3_03vpb")]([SubResource("Resource_ch7if")])
+expression = ExtResource("9_5ih08")
+character = ExtResource("3_sv5jy")
+text = "Okay we are going to get you set up , come back at 5pm."
+metadata/_custom_type_script = "uid://pp0hweyo2xia"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_i65u2"]
 shader = ExtResource("1_3n4vj")
@@ -24,6 +83,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_led2e")
 script = ExtResource("2_vogiq")
+dialogue_items = Array[Object]([SubResource("Resource_d2kxg"), SubResource("Resource_sqv3f"), SubResource("Resource_5ih08")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1460200335]
 material = SubResource("ShaderMaterial_i65u2")

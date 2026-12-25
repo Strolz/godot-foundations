@@ -83,7 +83,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_led2e")
 script = ExtResource("2_vogiq")
-dialogue_items = Array[Object]([SubResource("Resource_d2kxg"), SubResource("Resource_sqv3f"), SubResource("Resource_5ih08")])
+dialogue_items = Array[ExtResource("4_ccu7b")]([SubResource("Resource_d2kxg"), SubResource("Resource_sqv3f"), SubResource("Resource_5ih08")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1460200335]
 material = SubResource("ShaderMaterial_i65u2")

@@ -7,6 +7,7 @@ func _ready() -> void:
 	flame.material.set("shader_parameter/offset", global_position * 0.1)
 
 func _input_event(viewport: Viewport, event: InputEvent, shape_idx: int) -> void:
+	# validate a left mouse-button press before toggaling flame
 	var event_is_mouse_click: bool = (
 		event is InputEventMouseButton and 
 		event.button_index == MOUSE_BUTTON_LEFT and 
@@ -17,6 +18,7 @@ func _input_event(viewport: Viewport, event: InputEvent, shape_idx: int) -> void
 		toggle_flame()
 
 func toggle_flame():
+	# toggle flame visibility
 	if flame.visible:
 		flame.visible = false
 	else:

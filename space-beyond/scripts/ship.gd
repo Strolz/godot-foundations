@@ -51,8 +51,6 @@ func set_gem_count():
 
 func set_health():
 	space.health += 10
-	if space.health <= 0:
-		space.health = 0
 	space.update_UI()
 
 func _on_boost_timer_timeout() -> void:

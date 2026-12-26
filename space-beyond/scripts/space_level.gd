@@ -9,3 +9,5 @@ func _ready() -> void:
 func update_UI():
 	get_node("UI/GemCount").text = "x" + str(gem_count)
 	get_node("UI/HealthBar").value = health
+	if health <= 0:
+		health = 0

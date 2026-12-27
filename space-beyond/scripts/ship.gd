@@ -12,10 +12,6 @@ var boost_speed := 2000.0
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
 
-# initialize player health and collected gem count
-var health := 100
-var gem_count := 0
-
 func _ready() -> void:
 	# connect collision detectin and timer signals
 	area_entered.connect(_on_area_entered)

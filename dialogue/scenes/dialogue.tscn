@@ -4,9 +4,90 @@
 [ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_led2e"]
 [ext_resource type="Texture2D" uid="uid://bnly1gkbxw6b5" path="res://assets/bubble_pattern.png" id="2_bfpow"]
 [ext_resource type="Script" uid="uid://b1n7snjoympp" path="res://scripts/dialogue.gd" id="2_vogiq"]
+[ext_resource type="Script" uid="uid://pp0hweyo2xia" path="res://scripts/dialogue_item.gd" id="3_6xhvj"]
 [ext_resource type="Texture2D" uid="uid://copkt78vgp37i" path="res://assets/sophia.png" id="3_bfpow"]
 [ext_resource type="Texture2D" uid="uid://d000xjtr4iqtk" path="res://assets/emotion_regular.png" id="4_fyky8"]
+[ext_resource type="Texture2D" uid="uid://vb24hfgkeyti" path="res://assets/pink.png" id="4_sv5jy"]
+[ext_resource type="Script" uid="uid://8f2f7e1eoahf" path="res://scripts/DialogueChoice.gd" id="5_ocawk"]
+[ext_resource type="Texture2D" uid="uid://dchimpdsnda13" path="res://assets/emotion_happy.png" id="6_5ih08"]
 [ext_resource type="AudioStream" uid="uid://bafjgt7eu3x5a" path="res://assets/talking_synth.ogg" id="7_x1cjp"]
+[ext_resource type="Texture2D" uid="uid://bhinvhx75etr2" path="res://assets/emotion_sad.png" id="8_sv5jy"]
+[ext_resource type="Texture2D" uid="uid://b2r3y8hgvp3bs" path="res://assets/extras/emotion_angry.png" id="9_ocawk"]
+
+[sub_resource type="Resource" id="Resource_x1cjp"]
+script = ExtResource("5_ocawk")
+text = "Im looking for sophia..."
+target_line_idx = 1
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_tp716"]
+script = ExtResource("5_ocawk")
+text = "Can you tell me about the auction?"
+target_line_idx = 3
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_03vpb"]
+script = ExtResource("5_ocawk")
+text = "Goodbye! (leave)"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_noxhw"]
+script = ExtResource("3_6xhvj")
+choices = Array[ExtResource("5_ocawk")]([SubResource("Resource_x1cjp"), SubResource("Resource_tp716"), SubResource("Resource_03vpb")])
+expression = ExtResource("6_5ih08")
+character = ExtResource("4_sv5jy")
+text = "Welcome, how can I help you today?"
+
+[sub_resource type="Resource" id="Resource_sqv3f"]
+script = ExtResource("5_ocawk")
+text = "Let's start over I'm lost"
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_ch7if"]
+script = ExtResource("5_ocawk")
+text = "I'm here to throw hands with you foo"
+target_line_idx = 2
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_16587"]
+script = ExtResource("5_ocawk")
+text = "Nevermind I'm Leaving"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_d2kxg"]
+script = ExtResource("3_6xhvj")
+choices = Array[ExtResource("5_ocawk")]([SubResource("Resource_sqv3f"), SubResource("Resource_ch7if"), SubResource("Resource_16587")])
+expression = ExtResource("8_sv5jy")
+character = ExtResource("3_bfpow")
+text = "I'm right here, wasup?!"
+
+[sub_resource type="Resource" id="Resource_sv5jy"]
+script = ExtResource("5_ocawk")
+text = "Fine I'm Out of HERE! (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_1g5py"]
+script = ExtResource("3_6xhvj")
+choices = Array[ExtResource("5_ocawk")]([SubResource("Resource_sv5jy")])
+expression = ExtResource("9_ocawk")
+character = ExtResource("4_sv5jy")
+text = "No, fighting! You are out of here! "
+
+[sub_resource type="Resource" id="Resource_5ih08"]
+script = ExtResource("5_ocawk")
+text = "Thanks for the Info! (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://8f2f7e1eoahf"
+
+[sub_resource type="Resource" id="Resource_ocawk"]
+script = ExtResource("3_6xhvj")
+choices = Array[ExtResource("5_ocawk")]([SubResource("Resource_5ih08")])
+expression = ExtResource("6_5ih08")
+character = ExtResource("4_sv5jy")
+text = "The auction started 20 years ago and will start tmrw @ 8pm, see you there !"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_i65u2"]
 shader = ExtResource("1_3n4vj")
@@ -24,6 +105,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_led2e")
 script = ExtResource("2_vogiq")
+dialogue_items = Array[ExtResource("3_6xhvj")]([SubResource("Resource_noxhw"), SubResource("Resource_d2kxg"), SubResource("Resource_1g5py"), SubResource("Resource_ocawk")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1460200335]
 material = SubResource("ShaderMaterial_i65u2")

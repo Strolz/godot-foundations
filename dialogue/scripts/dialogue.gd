@@ -1,7 +1,9 @@
+@tool
 @icon("res://assets/dialogue_scene_icon.svg")
 extends Control
 
-@export var dialogue_items: Array[DialogueItem] = []
+@export var dialogue_items: Array[DialogueItem] = []:
+	set = set_dialogue_items
 
 @onready var rich_text_label: RichTextLabel = %RichTextLabel
 @onready var audio_stream_player: AudioStreamPlayer2D = %AudioStreamPlayer2D
@@ -10,6 +12,8 @@ extends Control
 @onready var action_buttons_container: VBoxContainer = %ActionButtonsContainer
 
 func _ready() -> void:
+	if Engine.is_editor_hint():
+		return
 	show_text(0)
 
 func create_buttons(choices_data: Array[DialogueChoice]) -> void:
@@ -63,3 +67,9 @@ func slide_in() -> void:
 	
 	body.modulate.a = 0.0
 	tween.parallel().tween_property(body, "modulate:a", 1.0, 0.3)
+
+func set_dialogue_items(new_dialogue_items: Array[DialogueItem]) -> void:
+	for index in new_dialogue_items.size():
+		if new_dialogue_items[index] == null:
+			new_dialogue_items[index] = DialogueItem.new()
+	dialogue_items = new_dialogue_items

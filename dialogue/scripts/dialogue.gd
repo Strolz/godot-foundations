@@ -16,6 +16,11 @@ func _ready() -> void:
 		return
 	show_text(0)
 
+func _get_configuration_warnings() -> PackedStringArray:
+	if dialogue_items.is_empty():
+		return ["You need at least one dialogue item for the dialogue system to work."]
+	return[]
+
 func create_buttons(choices_data: Array[DialogueChoice]) -> void:
 	for button in action_buttons_container.get_children():
 		button.queue_free()
@@ -73,8 +78,4 @@ func set_dialogue_items(new_dialogue_items: Array[DialogueItem]) -> void:
 		if new_dialogue_items[index] == null:
 			new_dialogue_items[index] = DialogueItem.new()
 	dialogue_items = new_dialogue_items
-
-func _get_configuration_warnings() -> PackedStringArray:
-	if dialogue_items.is_empty():
-		return ["You need at least one dialogue item for the dialogue system to work."]
-	return[]
+	update_configuration_warnings()

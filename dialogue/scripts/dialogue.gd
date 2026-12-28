@@ -1,3 +1,4 @@
+@icon("res://assets/dialogue_scene_icon.svg")
 extends Control
 
 @export var dialogue_items: Array[DialogueItem] = []

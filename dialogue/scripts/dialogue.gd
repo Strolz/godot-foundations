@@ -10,7 +10,11 @@ extends Control
 @export var dialogue_items: Array[DialogueItem] = []:
 	set = set_dialogue_items
 
+<<<<<<< HEAD
 # cache node refernces
+=======
+# cache node references
+>>>>>>> f7026497209a47c7617590ee52e2442d4ad45b3c
 @onready var rich_text_label: RichTextLabel = %RichTextLabel
 @onready var audio_stream_player: AudioStreamPlayer2D = %AudioStreamPlayer2D
 @onready var body: TextureRect = %Body

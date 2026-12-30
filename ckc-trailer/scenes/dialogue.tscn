@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dnwyeq8kh8l26"]
 
 [ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_jwyou"]
-[ext_resource type="Texture2D" uid="uid://dpujhn8thpgx1" path="res://assets/images/gus1.png" id="2_3n4vj"]
+[ext_resource type="Texture2D" uid="uid://dbcv8lffirvc7" path="res://assets/images/rosco.png" id="2_3n4vj"]
 
 [node name="Dialogue" type="Control" unique_id=566085069]
 layout_mode = 3
@@ -25,10 +25,10 @@ layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 144.0
-offset_top = -384.0
-offset_right = 889.0
-offset_bottom = 384.0
+offset_left = 225.0
+offset_top = -785.0
+offset_right = 1740.0
+offset_bottom = 711.0
 grow_vertical = 2
 texture = ExtResource("2_3n4vj")
 

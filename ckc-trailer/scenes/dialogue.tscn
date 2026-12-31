@@ -8,12 +8,14 @@
 [ext_resource type="Script" uid="uid://dsqq2x7pwickq" path="res://scripts/dialogue_item.gd" id="3_vogiq"]
 [ext_resource type="Script" uid="uid://bpmeytmvc1tab" path="res://scripts/dialogue_choice.gd" id="4_x1cjp"]
 [ext_resource type="Texture2D" uid="uid://dpujhn8thpgx1" path="res://assets/images/gus1.png" id="6_03vpb"]
+[ext_resource type="Texture2D" uid="uid://bwkklnbwrp3t" path="res://assets/images/chloe.png" id="7_ccu7b"]
+[ext_resource type="Texture2D" uid="uid://pd7xeg3pi5w2" path="res://assets/images/roxy.png" id="8_6xhvj"]
 [ext_resource type="AudioStream" uid="uid://bpetipp2sr6t1" path="res://assets/audio/dog-sound.ogg" id="8_tp716"]
 
 [sub_resource type="Resource" id="Resource_tp716"]
 script = ExtResource("4_x1cjp")
 text = "Oh ya, what kind of journey?"
-target_line_idx = 1
+target_line_idx = 3
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_03vpb"]
@@ -38,7 +40,7 @@ My name is rosco and I am here to take you on a journey!"
 [sub_resource type="Resource" id="Resource_sv5jy"]
 script = ExtResource("4_x1cjp")
 text = "Tell me about Cozy kitties and coffee"
-target_line_idx = 3
+target_line_idx = 2
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_ocawk"]
@@ -57,7 +59,66 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_sv5jy"), SubResource("Resource_ocawk"), SubResource("Resource_5ih08")])
 pet = ExtResource("6_03vpb")
-text = "I'm Gus, nice to meet you. Rosco told me you've been asking about Tony?! Who sent you?!"
+text = "I'm Gus, Rosco told me you've been asking about Tony?! Who sent you?!"
+
+[sub_resource type="Resource" id="Resource_d2kxg"]
+script = ExtResource("4_x1cjp")
+text = "Oh ya?!? Let's see the trailer"
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_1g5py"]
+script = ExtResource("4_x1cjp")
+text = "Sounds Lame (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_sqv3f"]
+script = ExtResource("3_vogiq")
+choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_d2kxg"), SubResource("Resource_1g5py")])
+pet = ExtResource("6_03vpb")
+text = "You havn't heard?! Cozy Kitties and Coffee is one of the coziest games droping in 2027!!"
+
+[sub_resource type="Resource" id="Resource_ch7if"]
+script = ExtResource("4_x1cjp")
+text = "Runs with pooch? yuck?"
+target_line_idx = 4
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_16587"]
+script = ExtResource("4_x1cjp")
+text = "How do I begin?"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_8xfpl"]
+script = ExtResource("4_x1cjp")
+text = "Move your pooch, I;m leaving (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_l1nsy"]
+script = ExtResource("3_vogiq")
+choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_ch7if"), SubResource("Resource_16587"), SubResource("Resource_8xfpl")])
+pet = ExtResource("7_ccu7b")
+text = "Hello Traveler, I am the one known as 'Runs with pooch' your journey begins here."
+
+[sub_resource type="Resource" id="Resource_o2ask"]
+script = ExtResource("4_x1cjp")
+text = "I'm sorry lets watch the trailer"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_yrhe6"]
+script = ExtResource("4_x1cjp")
+text = "Never! (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_rwcra"]
+script = ExtResource("3_vogiq")
+choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_o2ask"), SubResource("Resource_yrhe6")])
+pet = ExtResource("8_6xhvj")
+text = "HOW DARE ye! I am third generation Runs with pooch sire! Apologize or die!"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_8fv1h"]
 shader = ExtResource("2_fyky8")
@@ -71,7 +132,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_jwyou")
 script = ExtResource("2_led2e")
-dialogue_items = Array[ExtResource("3_vogiq")]([SubResource("Resource_6xhvj"), SubResource("Resource_noxhw")])
+dialogue_items = Array[ExtResource("3_vogiq")]([SubResource("Resource_6xhvj"), SubResource("Resource_noxhw"), SubResource("Resource_sqv3f"), SubResource("Resource_l1nsy"), SubResource("Resource_rwcra")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1104510777]
 layout_mode = 1

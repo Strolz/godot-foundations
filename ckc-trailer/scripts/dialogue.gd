@@ -10,6 +10,52 @@ extends Control
 @onready var body: TextureRect = $Body
 @onready var action_buttons_container: VBoxContainer = $VBoxContainer/ActionButtonsContainer
 
+func _ready() -> void:
+	if Engine.is_editor_hint():
+		return
+	show_text(0)
+func _get_configuration_warnings() -> PackedStringArray:
+	if dialogue_items.is_empty():
+		return ["You need at least one dialogue item for the dialogue system to work."]
+	return []
+
+func create_buttons(choices_data: Array[DialogueChoice]) -> void:
+	for button in action_buttons_container.get_children():
+		button.queue_free()
+	
+	for choice in choices_data:
+		var button := Button.new()
+		action_buttons_container.add_child(button)
+		button.text = choice.text
+		if choice.is_quit == true:
+			button.pressed.connect(get_tree().quit)
+		else:
+			var target_line_idx := choice.target_line_idx
+			button.pressed.connect(show_text.bind(target_line_idx))
+
+func show_text(current_item_index: int) -> void:
+	var current_item := dialogue_items[current_item_index]
+	body.texture = current_item.pet
+	rich_text_label.text = current_item.text
+	create_buttons(current_item.choices)
+	
+	rich_text_label.visible_ratio = 0.0
+	
+	var tween := create_tween()
+	var duration: float = rich_text_label.get_parsed_text().length() / 20.0
+	tween.tween_property(rich_text_label, "visible_ratio", 1.0, duration)
+	
+	var sound_max_offset := audio_stream_player_2d.stream.get_length() - duration
+	var sound_start_position := randf() * sound_max_offset
+	audio_stream_player_2d.play(sound_start_position)
+	tween.finished.connect(audio_stream_player_2d.stop)
+	
+	for button: Button in action_buttons_container.get_children():
+		button.visible = false
+	tween.finished.connect(func() -> void:
+		for button: Button in action_buttons_container.get_children():
+			button.visible = true
+	)
 
 func set_dialogue_items(new_dialogue_items: Array[DialogueItem]) -> void:
 	# intialize empty dialogue resources and refresh editor warnings

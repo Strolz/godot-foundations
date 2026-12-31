@@ -6,6 +6,58 @@
 [ext_resource type="Script" uid="uid://dr73n56t14ma4" path="res://scripts/dialogue.gd" id="2_led2e"]
 [ext_resource type="Texture2D" uid="uid://bl7x1o7pveghv" path="res://assets/images/catpaw.png" id="3_led2e"]
 [ext_resource type="Script" uid="uid://dsqq2x7pwickq" path="res://scripts/dialogue_item.gd" id="3_vogiq"]
+[ext_resource type="Script" uid="uid://bpmeytmvc1tab" path="res://scripts/dialogue_choice.gd" id="4_x1cjp"]
+[ext_resource type="Texture2D" uid="uid://dpujhn8thpgx1" path="res://assets/images/gus1.png" id="6_03vpb"]
+[ext_resource type="AudioStream" uid="uid://bpetipp2sr6t1" path="res://assets/audio/dog-sound.ogg" id="8_tp716"]
+
+[sub_resource type="Resource" id="Resource_tp716"]
+script = ExtResource("4_x1cjp")
+text = "Oh ya, what kind of journey?"
+target_line_idx = 1
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_03vpb"]
+script = ExtResource("4_x1cjp")
+text = "Do you know where I can find Tony?"
+target_line_idx = 1
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_ccu7b"]
+script = ExtResource("4_x1cjp")
+text = "Fuck this im out of here (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_6xhvj"]
+script = ExtResource("3_vogiq")
+choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_tp716"), SubResource("Resource_03vpb"), SubResource("Resource_ccu7b")])
+pet = ExtResource("2_3n4vj")
+text = "Yo wasssup! 
+My name is rosco and I am here to take you on a journey!"
+
+[sub_resource type="Resource" id="Resource_sv5jy"]
+script = ExtResource("4_x1cjp")
+text = "Tell me about Cozy kitties and coffee"
+target_line_idx = 3
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_ocawk"]
+script = ExtResource("4_x1cjp")
+text = "No one sent me?"
+target_line_idx = 3
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_5ih08"]
+script = ExtResource("4_x1cjp")
+text = "Leave (exit)"
+is_quit = true
+metadata/_custom_type_script = "uid://bpmeytmvc1tab"
+
+[sub_resource type="Resource" id="Resource_noxhw"]
+script = ExtResource("3_vogiq")
+choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_sv5jy"), SubResource("Resource_ocawk"), SubResource("Resource_5ih08")])
+pet = ExtResource("6_03vpb")
+text = "I'm Gus, nice to meet you. Rosco told me you've been asking about Tony?! Who sent you?!"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_8fv1h"]
 shader = ExtResource("2_fyky8")
@@ -19,7 +71,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_jwyou")
 script = ExtResource("2_led2e")
-dialogue_items = Array[ExtResource("3_vogiq")]([null])
+dialogue_items = Array[ExtResource("3_vogiq")]([SubResource("Resource_6xhvj"), SubResource("Resource_noxhw")])
 
 [node name="Background" type="ColorRect" parent="." unique_id=1104510777]
 layout_mode = 1
@@ -88,3 +140,4 @@ layout_mode = 2
 text = "OK!"
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=44765409]
+stream = ExtResource("8_tp716")

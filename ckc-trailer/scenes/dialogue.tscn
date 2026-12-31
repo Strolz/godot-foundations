@@ -25,10 +25,10 @@ layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = 225.0
+offset_left = 159.0
 offset_top = -335.0
-offset_right = 836.0
-offset_bottom = 261.0
+offset_right = 956.0
+offset_bottom = 333.0
 grow_vertical = 2
 texture = ExtResource("2_3n4vj")
 

@@ -19,6 +19,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0.9529412, 0.8980392, 0.79607844, 1)
 
 [node name="Body" type="TextureRect" parent="." unique_id=649706087]
 layout_mode = 1

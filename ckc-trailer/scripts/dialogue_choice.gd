@@ -1,0 +1,1 @@
+class_name DialogueChoice extends Resource

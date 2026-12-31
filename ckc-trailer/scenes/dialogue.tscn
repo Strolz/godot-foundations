@@ -3,6 +3,7 @@
 [ext_resource type="Theme" uid="uid://b2qytel5tejed" path="res://themes/main_theme.tres" id="1_jwyou"]
 [ext_resource type="Texture2D" uid="uid://dbcv8lffirvc7" path="res://assets/images/rosco.png" id="2_3n4vj"]
 [ext_resource type="Shader" uid="uid://dyno5qsmvm22y" path="res://shaders/background.gdshader" id="2_fyky8"]
+[ext_resource type="Script" uid="uid://dr73n56t14ma4" path="res://scripts/dialogue.gd" id="2_led2e"]
 [ext_resource type="Texture2D" uid="uid://bl7x1o7pveghv" path="res://assets/images/catpaw.png" id="3_led2e"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_8fv1h"]
@@ -16,6 +17,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_jwyou")
+script = ExtResource("2_led2e")
 
 [node name="Background" type="ColorRect" parent="." unique_id=1104510777]
 layout_mode = 1

@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://bwkklnbwrp3t" path="res://assets/images/chloe.png" id="7_ccu7b"]
 [ext_resource type="Texture2D" uid="uid://pd7xeg3pi5w2" path="res://assets/images/roxy.png" id="8_6xhvj"]
 [ext_resource type="AudioStream" uid="uid://bpetipp2sr6t1" path="res://assets/audio/dog-sound.ogg" id="8_tp716"]
+[ext_resource type="AudioStream" uid="uid://b30ychrapp772" path="res://assets/audio/cat-sound.ogg" id="9_sv5jy"]
 
 [sub_resource type="Resource" id="Resource_tp716"]
 script = ExtResource("4_x1cjp")
@@ -33,6 +34,7 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_6xhvj"]
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_tp716"), SubResource("Resource_03vpb"), SubResource("Resource_ccu7b")])
+voice = ExtResource("8_tp716")
 pet = ExtResource("2_3n4vj")
 text = "Yo wasssup! 
 My name is rosco and I am here to take you on a journey!"
@@ -58,6 +60,7 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_noxhw"]
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_sv5jy"), SubResource("Resource_ocawk"), SubResource("Resource_5ih08")])
+voice = ExtResource("8_tp716")
 pet = ExtResource("6_03vpb")
 text = "I'm Gus, Rosco told me you've been asking about Tony?! Who sent you?!"
 
@@ -75,8 +78,9 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_sqv3f"]
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_d2kxg"), SubResource("Resource_1g5py")])
+voice = ExtResource("8_tp716")
 pet = ExtResource("6_03vpb")
-text = "You havn't heard?! Cozy Kitties and Coffee is one of the coziest games droping in 2027!!"
+text = "You havn't heard?! Cozy Kitties and Coffee is one of the coziest games dropping in 2027!!"
 
 [sub_resource type="Resource" id="Resource_ch7if"]
 script = ExtResource("4_x1cjp")
@@ -99,6 +103,7 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_l1nsy"]
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_ch7if"), SubResource("Resource_16587"), SubResource("Resource_8xfpl")])
+voice = ExtResource("9_sv5jy")
 pet = ExtResource("7_ccu7b")
 text = "Hello Traveler, I am the one known as 'Runs with pooch' your journey begins here."
 
@@ -117,6 +122,7 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_rwcra"]
 script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_o2ask"), SubResource("Resource_yrhe6")])
+voice = ExtResource("9_sv5jy")
 pet = ExtResource("8_6xhvj")
 text = "HOW DARE ye! I am third generation Runs with pooch sire! Apologize or die!"
 
@@ -201,4 +207,3 @@ layout_mode = 2
 text = "OK!"
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=44765409]
-stream = ExtResource("8_tp716")

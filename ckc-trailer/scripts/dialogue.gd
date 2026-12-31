@@ -35,6 +35,7 @@ func create_buttons(choices_data: Array[DialogueChoice]) -> void:
 
 func show_text(current_item_index: int) -> void:
 	var current_item := dialogue_items[current_item_index]
+	audio_stream_player_2d.stream = current_item.voice
 	body.texture = current_item.pet
 	rich_text_label.text = current_item.text
 	create_buttons(current_item.choices)

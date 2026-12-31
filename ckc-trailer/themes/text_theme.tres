@@ -3,4 +3,5 @@
 [ext_resource type="FontFile" uid="uid://gh3b4xno2h7k" path="res://assets/fonts/HennyPenny-Regular.ttf" id="1_6ji6k"]
 
 [resource]
+RichTextLabel/font_sizes/normal_font_size = 60
 RichTextLabel/fonts/normal_font = ExtResource("1_6ji6k")

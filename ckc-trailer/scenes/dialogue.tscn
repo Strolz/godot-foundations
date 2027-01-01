@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dpujhn8thpgx1" path="res://assets/images/gus1.png" id="6_03vpb"]
 [ext_resource type="Texture2D" uid="uid://bwkklnbwrp3t" path="res://assets/images/chloe.png" id="7_ccu7b"]
 [ext_resource type="Texture2D" uid="uid://pd7xeg3pi5w2" path="res://assets/images/roxy.png" id="8_6xhvj"]
+[ext_resource type="PackedScene" uid="uid://cc1ldcsdf4pht" path="res://scenes/trailer.tscn" id="8_ocawk"]
 [ext_resource type="AudioStream" uid="uid://bpetipp2sr6t1" path="res://assets/audio/dog-sound.ogg" id="8_tp716"]
 [ext_resource type="AudioStream" uid="uid://b30ychrapp772" path="res://assets/audio/cat-sound.ogg" id="9_sv5jy"]
 
@@ -67,6 +68,7 @@ text = "I'm Gus, Rosco told me you've been asking about Tony?! Who sent you?!"
 [sub_resource type="Resource" id="Resource_d2kxg"]
 script = ExtResource("4_x1cjp")
 text = "Oh ya?!? Let's see the trailer"
+next_scene = ExtResource("8_ocawk")
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_1g5py"]
@@ -91,12 +93,12 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 [sub_resource type="Resource" id="Resource_16587"]
 script = ExtResource("4_x1cjp")
 text = "How do I begin?"
-is_quit = true
+next_scene = ExtResource("8_ocawk")
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_8xfpl"]
 script = ExtResource("4_x1cjp")
-text = "Move your pooch, I;m leaving (exit)"
+text = "Move your pooch, I'm leaving (exit)"
 is_quit = true
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
@@ -110,7 +112,7 @@ text = "Hello Traveler, I am the one known as 'Runs with pooch' your journey beg
 [sub_resource type="Resource" id="Resource_o2ask"]
 script = ExtResource("4_x1cjp")
 text = "I'm sorry lets watch the trailer"
-is_quit = true
+next_scene = ExtResource("8_ocawk")
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_yrhe6"]

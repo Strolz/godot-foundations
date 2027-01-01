@@ -29,6 +29,10 @@ func create_buttons(choices_data: Array[DialogueChoice]) -> void:
 		button.text = choice.text
 		if choice.is_quit == true:
 			button.pressed.connect(get_tree().quit)
+		elif choice.next_scene != null:
+			button.pressed.connect(
+				get_tree().change_scene_to_packed.bind(choice.next_scene)
+			)
 		else:
 			var target_line_idx := choice.target_line_idx
 			button.pressed.connect(show_text.bind(target_line_idx))

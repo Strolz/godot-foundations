@@ -14,28 +14,11 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		return
 	show_text(0)
+
 func _get_configuration_warnings() -> PackedStringArray:
 	if dialogue_items.is_empty():
 		return ["You need at least one dialogue item for the dialogue system to work."]
 	return []
-
-func create_buttons(choices_data: Array[DialogueChoice]) -> void:
-	for button in action_buttons_container.get_children():
-		button.queue_free()
-	
-	for choice in choices_data:
-		var button := Button.new()
-		action_buttons_container.add_child(button)
-		button.text = choice.text
-		if choice.is_quit == true:
-			button.pressed.connect(get_tree().quit)
-		elif choice.next_scene != null:
-			button.pressed.connect(
-				get_tree().change_scene_to_packed.bind(choice.next_scene)
-			)
-		else:
-			var target_line_idx := choice.target_line_idx
-			button.pressed.connect(show_text.bind(target_line_idx))
 
 func show_text(current_item_index: int) -> void:
 	var current_item := dialogue_items[current_item_index]
@@ -61,6 +44,24 @@ func show_text(current_item_index: int) -> void:
 		for button: Button in action_buttons_container.get_children():
 			button.visible = true
 	)
+
+func create_buttons(choices_data: Array[DialogueChoice]) -> void:
+	for button in action_buttons_container.get_children():
+		button.queue_free()
+	
+	for choice in choices_data:
+		var button := Button.new()
+		action_buttons_container.add_child(button)
+		button.text = choice.text
+		if choice.is_quit == true:
+			button.pressed.connect(get_tree().quit)
+		elif choice.next_scene != null:
+			button.pressed.connect(
+				get_tree().change_scene_to_packed.bind(choice.next_scene)
+			)
+		else:
+			var target_line_idx := choice.target_line_idx
+			button.pressed.connect(show_text.bind(target_line_idx))
 
 func set_dialogue_items(new_dialogue_items: Array[DialogueItem]) -> void:
 	# intialize empty dialogue resources and refresh editor warnings

@@ -54,7 +54,7 @@ func create_buttons(choices_data: Array[DialogueChoice]) -> void:
 		action_buttons_container.add_child(button)
 		button.text = choice.text
 		if choice.is_quit == true:
-			button.pressed.connect(get_tree().quit)
+			button.pressed.connect(handle_quit)
 		elif choice.next_scene != null:
 			button.pressed.connect(
 				get_tree().change_scene_to_packed.bind(choice.next_scene)
@@ -62,6 +62,13 @@ func create_buttons(choices_data: Array[DialogueChoice]) -> void:
 		else:
 			var target_line_idx := choice.target_line_idx
 			button.pressed.connect(show_text.bind(target_line_idx))
+
+func handle_quit() -> void:
+	if OS.has_feature("web"):
+		var window = JavaScriptBridge.get_interface("window")
+		window.location.href = "https://antonstrolz.netlify.app/"
+	else:
+		get_tree().quit()
 
 func set_dialogue_items(new_dialogue_items: Array[DialogueItem]) -> void:
 	# intialize empty dialogue resources and refresh editor warnings

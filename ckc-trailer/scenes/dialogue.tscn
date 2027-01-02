@@ -28,7 +28,7 @@ metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
 [sub_resource type="Resource" id="Resource_ccu7b"]
 script = ExtResource("4_x1cjp")
-text = "Fuck this im out of here (exit)"
+text = "I'm out of here (exit)"
 is_quit = true
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
@@ -86,7 +86,7 @@ text = "You havn't heard?! Cozy Kitties and Coffee is one of the coziest games d
 
 [sub_resource type="Resource" id="Resource_ch7if"]
 script = ExtResource("4_x1cjp")
-text = "Runs with pooch? yuck?"
+text = "Tell me about runs with pooch?"
 target_line_idx = 4
 metadata/_custom_type_script = "uid://bpmeytmvc1tab"
 
@@ -107,7 +107,7 @@ script = ExtResource("3_vogiq")
 choices = Array[ExtResource("4_x1cjp")]([SubResource("Resource_ch7if"), SubResource("Resource_16587"), SubResource("Resource_8xfpl")])
 voice = ExtResource("9_sv5jy")
 pet = ExtResource("7_ccu7b")
-text = "Hello Traveler, I am the one known as 'Runs with pooch' your journey begins here."
+text = "Hello Traveler, I am Chloe Bear. Rosco and I will lead you to the trailer."
 
 [sub_resource type="Resource" id="Resource_o2ask"]
 script = ExtResource("4_x1cjp")

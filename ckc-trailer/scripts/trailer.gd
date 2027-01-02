@@ -21,15 +21,15 @@ var slide_deck := {
 # define slideshow sequence 
 var slides: Array[Dictionary] = [
 	{
-		"text": "ฅ^•ﻌ•^ฅ Coming Spring 2027 ฅ^•ﻌ•^ฅ"
+		"text": "Coming Spring 2027.... It's about to get cozy"
 	},
 	{
 		"slide": slide_deck["first_slide"],
-		"text": "Bring charming pixel art to life, one color at a time."
+		"text": "Bring charming pixel art to life, one color at a time"
 	},
 	{
 		"slide": slide_deck["second_slide"],
-		"text": "Unwind, get creative, and turn little moments into masterpieces."
+		"text": "Unwind and turn little moments into masterpieces"
 	},
 	{
 		"slide": slide_deck["third_slide"],

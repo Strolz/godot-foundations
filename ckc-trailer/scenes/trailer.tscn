@@ -103,3 +103,8 @@ volume_db = 20.0
 [node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1926492986]
 stream = ExtResource("4_uprws")
 volume_db = 10.0
+
+[node name="EndScene" type="Timer" parent="." unique_id=1038674804]
+wait_time = 55.0
+one_shot = true
+autostart = true
